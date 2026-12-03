@@ -7,7 +7,7 @@ OVERWRITE=false
 GITHUB_TOKEN=NONE
 
 # Let the URL not end with /.
-URL=https://github.com/indic-dict/stardict-sanskrit-kAvya/raw/gh-pages/tars
+URL=https://github.com/indic-dict/stardict-sanskrit-student/raw/gh-pages/tars
 
 
 .PHONY: all stardict tars
